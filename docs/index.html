@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Project: Jelly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="./assets/index-Dbhj7jJT.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DwDAVNoS.css">
+</head>
+
+<body>
+  <div id="app">
+    <!-- Splash Screen -->
+    <div id="splash-screen" class="screen">
+      <div class="logo-container">
+        <h1 class="logo-main">Project: Jelly</h1>
+        <p class="tap-to-start">Tap to Start</p>
+      </div>
+    </div>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="screen hidden">
+      <div class="logo-container">
+        <h2>Loading Jelly-verse...</h2>
+        <div class="loading-bar-container">
+          <div class="loading-bar-fill" id="loading-bar"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Game Screen -->
+    <div id="game-screen" class="screen hidden">
+      <!-- Top UI -->
+      <div class="top-bar">
+        <div class="currency-display">
+          <span class="jelly-icon"></span>
+          <span id="jelly-count" class="jelly-count">0</span>
+        </div>
+        <div class="jps-display">
+          <span id="jps-count">0</span> / sec
+        </div>
+      </div>
+
+      <!-- Main Area -->
+      <div class="main-area">
+        <div class="cat-container" id="cat-container">
+          <div class="cat-placeholder"></div>
+          <!-- Floating numbers will be appended here -->
+        </div>
+      </div>
+
+      <!-- Bottom Nav -->
+      <div class="bottom-nav">
+        <button class="nav-btn active" data-target="home">
+          <span>🏠</span>
+          <span>Studio</span>
+        </button>
+        <button class="nav-btn" data-target="shop">
+          <span>🛍️</span>
+          <span>Shop</span>
+        </button>
+        <button class="nav-btn" data-target="collection">
+          <span>📖</span>
+          <span>Album</span>
+        </button>
+        <button class="nav-btn" data-target="settings">
+          <span>⚙️</span>
+          <span>Settings</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Modal Overlay -->
+    <div id="modal-overlay" class="modal-overlay">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title" id="modal-title">Menu</h2>
+          <button class="close-btn" id="modal-close">&times;</button>
+        </div>
+        <div class="modal-body" id="modal-body">
+          <!-- Content Injected via JS -->
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+
+</html>
